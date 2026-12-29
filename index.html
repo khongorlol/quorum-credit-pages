@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Choose your Quorum Credit workspace for credit review, company administration or platform management.">
+<title>Quorum Credit · Workspaces</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23093735'/%3E%3Ccircle cx='19' cy='19' r='11' fill='none' stroke='%23d6f1ad' stroke-width='4'/%3E%3Cpath d='M21 21L33 33' stroke='%23d6f1ad' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#103d39;--muted:#4d6561;--line:#d5ded6;--paper:#f5f6f0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1140px,90%);margin:auto}
+header,footer,nav,.status,.top,.bottom{display:flex;align-items:center;justify-content:space-between}
+header{padding:26px 0}
+.brand{font:700 33px/.95 Georgia,serif;letter-spacing:-2px}
+.brand small{display:block;text-align:right;font:700 10px/1.25 Arial,sans-serif;letter-spacing:3.6px;margin-top:4px;margin-right:-3px}
+nav{gap:3px;padding:3px;border-radius:24px;border:1px solid var(--line)}
+button{border:none;color:var(--muted);font:600 13px Arial,sans-serif;background:none;border-radius:20px;padding:8px 15px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #1774cb;outline-offset:5px}
+.hero{position:relative;isolation:isolate;background:#0a3936;color:#fffef6;border-radius:24px;overflow:hidden;padding:clamp(34px,5vw,68px);min-height:316px;display:grid;align-content:center}
+.art{position:absolute;inset:0;overflow:hidden;z-index:-1}
+#etch{position:absolute;right:-4%;height:130%;width:57%;top:-15%;mask-image:linear-gradient(90deg,transparent,#000 33%)}
+h1{font:normal clamp(48px,5.5vw,78px)/1.01 Georgia,serif;margin:0 0 25px;letter-spacing:-.05em}
+h1 span{color:#d9f1b4}
+.hero p{max-width:52%;font-size:17px;color:#d3e6df;margin:0;text-wrap:balance}
+[lang=mn] h1{font-size:clamp(37px,4.6vw,64px)}
+.status{justify-content:flex-start;gap:12px;margin:26px 4px;color:#714615;font-size:14px}
+.dot{width:9px;height:9px;background:#ae6718;box-shadow:0 0 0 4px #f3e6d2;border-radius:50%;flex:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+a{color:inherit;text-decoration:none}
+.card{border:1px solid var(--line);background:#fffffc;border-radius:18px;display:flex;flex-direction:column;padding:clamp(20px,2.2vw,32px);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#487665}
+.top{margin-bottom:24px}
+.icon{width:44px;height:44px;padding:10px;border-radius:13px;background:#e9f1e7}
+svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.go{height:22px;width:22px}
+h2{font-size:clamp(21px,1.9vw,27px);line-height:1.18;font-weight:600;letter-spacing:-.035em;margin:0}
+.card p{font-size:15px;color:var(--muted);margin:12px 0 26px;max-width:36ch}
+.bottom{margin-top:auto;border-top:1px solid #e4e9e2;padding-top:18px;font:13px/1.4 Consolas,monospace;color:#3e5b52;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--muted);padding:30px 0 36px;gap:18px}
+footer span:first-child{white-space:nowrap;font-weight:600}
+@media(max-width:780px){
+header{padding:21px 0}.brand{font-size:29px}.hero{min-height:278px;padding:34px 25px;border-radius:18px}
+h1{font-size:clamp(40px,8.7vw,58px)}[lang=mn] h1{font-size:clamp(29px,6.5vw,44px)}
+.hero p{font-size:15px;max-width:94%}#etch{right:-40%;width:110%;opacity:.32}
+.grid{grid-template-columns:1fr;gap:12px}.card{padding:22px}.card p{max-width:unset;margin-bottom:18px}
+.top{margin-bottom:17px}.status{align-items:flex-start;margin:20px 4px}.dot{margin-top:6px}
+footer{align-items:flex-start;flex-direction:column;gap:8px}.bottom{padding-top:14px}
+}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">Quorum<small>CREDIT</small></div>
+<nav aria-label="Language / Хэл"><button lang="en" aria-pressed="true">EN</button><button lang="mn" aria-pressed="false">МН</button></nav></header>
+<main>
+<section class="hero">
+<div class="art"><svg id="etch" viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div>
+<h1><b style="font-weight:inherit" data-mn="Ажлын орчноо">Choose your</b><br><span data-mn="сонгоно уу.">workspace.</span></h1>
+<p data-mn="Байгууллагаас олгосон эрхдээ тохирох хэсгийг сонгоно уу.">Use the role assigned by your organization.</p>
+</section>
+<div class="status" role="status"><span class="dot"></span><span data-mn="Нэвтрэх үйлчилгээ түр ажиллахгүй байна. Дараа дахин оролдоно уу.">Sign-in is temporarily unavailable. Please try these links again later.</span></div>
+<div class="grid">
+<a class="card" href="https://credit.quorum.mn/worker">
+<div class="top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 22H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10l5 5v5M14 2v6h6M7 9h3M7 13h4"/><circle cx="16.5" cy="16.5" r="3.8"/><path d="m19.2 19.2 3 3"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+<h2 data-mn="Зээлийн мэргэжилтэн">Credit officer</h2>
+<p data-mn="Дансны хуулга, гүйлгээний зориулалт болон мөнгөн урсгалыг хянана.">Review bank statements, check transactions and examine cash flow.</p>
+<div class="bottom">credit.quorum.mn/worker</div></a>
+<a class="card" href="https://credit.quorum.mn/admin">
+<div class="top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22h20M5 22V3h11v19m0-13h5v13M9 7h3M9 11h3M9 15h3M10 22v-3"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+<h2 data-mn="Байгууллагын админ">Company admin</h2>
+<p data-mn="Ажилтан урих, эрхийг удирдах, байгууллагын хэрэглээг хянах.">Invite staff, manage their access and track your company’s usage.</p>
+<div class="bottom">credit.quorum.mn/admin</div></a>
+<a class="card" href="https://credit.quorum.mn/owner">
+<div class="top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5c0 5 4 9 9 11 5-2 9-6 9-11V6L12 2ZM8 12l3 3 5-6"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+<h2 data-mn="Системийн админ">Platform owner</h2>
+<p data-mn="Байгууллагуудын данс болон системийн нийт хэрэглээг хянана.">Manage company accounts and review usage across organizations.</p>
+<div class="bottom">credit.quorum.mn/owner</div></a>
+</div>
+</main>
+<footer><span>Quorum Credit</span><span data-mn="Эрхээ мэдэхгүй бол байгууллагынхаа админтай холбогдоно уу.">Unsure which role to use? Contact your company administrator.</span></footer>
+</div>
+<script>
+const art=document.querySelector('#etch');
+for(let j=0;j<90;j++){
+ const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+ let d='';
+ for(let i=0;i<=400;i++){
+  const a=i*Math.PI/200, v=j/89, r=68+v*175+(18+v*22)*Math.cos(3*a+v*4)+14*Math.sin(5*a+v*3);
+  d+=(i?'L':'M')+(322+Math.cos(a)*r*1.09).toFixed(1)+' '+(225+Math.sin(a)*r).toFixed(1);
+ }
+ p.setAttribute('d',d+'Z');p.setAttribute('stroke',j<34?'#d4f2a7':'#8ad2bb');
+ p.setAttribute('stroke-width',j%9===0?'1.25':'.75');p.setAttribute('opacity',.83-j/200);art.append(p);
+}
+const labels=[...document.querySelectorAll('[data-mn]')], buttons=[...document.querySelectorAll('nav button')];
+labels.forEach(el=>el.dataset.en=el.textContent);
+function setLanguage(code){
+ document.documentElement.lang=code;
+ document.title='Quorum Credit · '+(code==='mn'?'Ажлын орчин':'Workspaces');
+ labels.forEach(el=>el.textContent=el.dataset[code]);
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.lang===code)));
+}
+buttons.forEach(b=>b.onclick=()=>setLanguage(b.lang));
+if(navigator.language.startsWith('mn'))setLanguage('mn');
+</script></body></html>
